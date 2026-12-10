@@ -1,7 +1,7 @@
 # agyTools
 
 ## Motivation
-A curated index of published Antigravity-related tools and plugins so you can see what each public repository does at a glance.
+A curated index of my published Antigravity-related tools and plugins so you can see what each public repository does at a glance.
 
 ## Published Tools
 - **agy-notif-tray** ([GitHub](https://github.com/silidev/agy-notif-tray)): Windows system tray toggle (`Auto` / `On` / `Off`) for Antigravity desktop toast notifications.
